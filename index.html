@@ -1,199 +1,134 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>โรงเรียนท่าลี่วิทยา</title>
-
-  <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      font-family: sans-serif;
-    }
-
-    body{
-      background:#f5f7fb;
-      color:#222;
-    }
-
-    header{
-      background:#1e3a8a;
-      color:white;
-      padding:60px 20px;
-      text-align:center;
-    }
-
-    header h1{
-      font-size:42px;
-      margin-bottom:10px;
-    }
-
-    header p{
-      font-size:18px;
-      opacity:0.9;
-    }
-
-    .container{
-      max-width:1200px;
-      margin:auto;
-      padding:30px 20px;
-    }
-
-    .menu-grid{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-      gap:20px;
-      margin-top:-40px;
-    }
-
-    .menu-card{
-      background:white;
-      padding:30px 20px;
-      border-radius:20px;
-      text-align:center;
-      text-decoration:none;
-      color:#222;
-      box-shadow:0 4px 12px rgba(0,0,0,0.08);
-      transition:0.2s;
-    }
-
-    .menu-card:hover{
-      transform:translateY(-5px);
-    }
-
-    .menu-card h3{
-      margin-top:10px;
-      font-size:20px;
-    }
-
-    .news{
-      margin-top:50px;
-    }
-
-    .news h2{
-      margin-bottom:20px;
-      color:#1e3a8a;
-    }
-
-    .news-card{
-      background:white;
-      padding:20px;
-      border-radius:15px;
-      margin-bottom:15px;
-      box-shadow:0 2px 8px rgba(0,0,0,0.05);
-    }
-
-    footer{
-      background:#1e3a8a;
-      color:white;
-      text-align:center;
-      padding:20px;
-      margin-top:50px;
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>หน้าหลัก | โรงเรียนท่าลี่วิทยา</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-
 <body>
-
-<header style="
-background:
-linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
-url('https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1600&auto=format&fit=crop');
-background-size:cover;
-background-position:center;
-color:white;
-padding:120px 20px;
-text-align:center;
-">
-
-<h1 style="font-size:48px; margin-bottom:15px;">
-โรงเรียนท่าลี่วิทยา
-</h1>
-
-<p style="font-size:20px;">
-มุ่งพัฒนาผู้เรียนสู่ความเป็นเลิศทางวิชาการและคุณธรรม
-</p>
-
-</header>
-
-<div class="container">
-
-  <div class="menu-grid">
-
-    <a href="#" class="menu-card">
-      <h3>📚 งานวิชาการ</h3>
-    </a>
-
-    <a href="#" class="menu-card">
-      <h3>📰 ข่าวประชาสัมพันธ์</h3>
-    </a>
-
-    <a href="#" class="menu-card">
-      <h3>👨‍🏫 บุคลากร</h3>
-    </a>
-
-    <a href="#" class="menu-card">
-      <h3>🏫 เกี่ยวกับโรงเรียน</h3>
-    </a>
-
-    <a href="#" class="menu-card">
-      <h3>📥 ดาวน์โหลด</h3>
-    </a>
-
-    <a href="#" class="menu-card">
-      <h3>🧑‍🎓 ระบบ SGS</h3>
-    </a>
-
-    <a href="#" class="menu-card">
-      <h3>🏛️ ITA</h3>
-    </a>
-
-    <a href="#" class="menu-card">
-      <h3>🗂️ งานบริหาร</h3>
-    </a>
-
-    <a href="#" class="menu-card">
-      <h3>🧪 กลุ่มสาระ</h3>
-    </a>
-
-    <a href="#" class="menu-card">
-      <h3>📊 DMC</h3>
-    </a>
-
-    <a href="#" class="menu-card">
-      <h3>💻 ระบบ IT</h3>
-    </a>
-
-    <a href="#" class="menu-card">
-      <h3>📞 ติดต่อ</h3>
-    </a>
-
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>ยินดีต้อนรับสู่เว็บไซต์โรงเรียนท่าลี่วิทยา</span>
+    <span>สำนักงานเขตพื้นที่การศึกษามัธยมศึกษาเลย หนองบัวลำภู</span>
   </div>
-
-  <div class="news">
-    <h2>ข่าวประชาสัมพันธ์</h2>
-
-    <div class="news-card">
-      📌 เปิดรับสมัครนักเรียนใหม่ ปีการศึกษา 2569
-    </div>
-
-    <div class="news-card">
-      📌 กิจกรรมวันวิทยาศาสตร์แห่งชาติ
-    </div>
-
-    <div class="news-card">
-      📌 ประกาศตารางสอบกลางภาค
-    </div>
-
-  </div>
-
 </div>
 
-<footer>
-  © 2026 โรงเรียนท่าลี่วิทยา
-</footer>
+<header class="brand">
+  <div class="brand-inner">
+    <div class="logo-wrap">
+      <div class="logo">🏫</div>
+      <div class="school-title">
+        <h1>โรงเรียนท่าลี่วิทยา</h1>
+        <strong>THALIWITTAYA SCHOOL</strong>
+        <p>มุ่งพัฒนาผู้เรียน สู่ความเป็นเลิศทางวิชาการและคุณธรรม</p>
+      </div>
+    </div>
+    <div class="search">ค้นหาข้อมูล...</div>
+  </div>
+</header>
 
+<nav>
+  <div class="nav-inner">
+    <a href="index.html">หน้าหลัก</a>
+    <a href="about.html">เกี่ยวกับโรงเรียน</a>
+    <a href="news.html">ข่าวประชาสัมพันธ์</a>
+    <a href="academic.html">วิชาการ</a>
+    <a href="staff.html">บุคลากร</a>
+    <a href="downloads.html">ดาวน์โหลด</a>
+    <a href="contact.html">ติดต่อเรา</a>
+  </div>
+</nav>
+<main class="page">
+  <aside class="left">
+    <div class="card">
+      <div class="card-title">เมนูหลัก</div>
+      <a class="side-link" href="index.html">หน้าหลัก</a>
+      <a class="side-link" href="about.html">ประวัติโรงเรียน</a>
+      <a class="side-link" href="academic.html">งานวิชาการ</a>
+      <a class="side-link" href="staff.html">บุคลากร</a>
+      <a class="side-link" href="news.html">ข่าวประชาสัมพันธ์</a>
+    </div>
+    <div class="card section">
+      <div class="card-title">ระบบงานภายใน</div>
+      <a class="side-link" href="#">ระบบ SGS</a>
+      <a class="side-link" href="#">DMC</a>
+      <a class="side-link" href="#">e-Office</a>
+      <a class="side-link" href="#">ITA Online</a>
+    </div>
+  </aside>
+
+  <section class="main">
+    <div class="hero">
+      <div>
+        <h2>โรงเรียนท่าลี่วิทยา</h2>
+        <p>แหล่งเรียนรู้ที่ส่งเสริมความรู้ คุณธรรม วินัย และทักษะชีวิตในศตวรรษที่ 21</p>
+        <div class="hero-buttons">
+          <a class="btn" href="news.html">ดูข่าวล่าสุด</a>
+          <a class="btn outline" href="downloads.html">ดาวน์โหลดเอกสาร</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="portal">
+      <a href="academic.html"><span class="icon">📚</span><strong>งานวิชาการ</strong></a>
+      <a href="news.html"><span class="icon">📰</span><strong>ข่าวประชาสัมพันธ์</strong></a>
+      <a href="staff.html"><span class="icon">👨‍🏫</span><strong>บุคลากร</strong></a>
+      <a href="about.html"><span class="icon">🏫</span><strong>เกี่ยวกับโรงเรียน</strong></a>
+      <a href="downloads.html"><span class="icon">📥</span><strong>ดาวน์โหลด</strong></a>
+      <a href="#"><span class="icon">🧑‍🎓</span><strong>ระบบ SGS</strong></a>
+      <a href="#"><span class="icon">🏛️</span><strong>ITA</strong></a>
+      <a href="#"><span class="icon">🗂️</span><strong>งานบริหาร</strong></a>
+      <a href="#"><span class="icon">🧪</span><strong>กลุ่มสาระ</strong></a>
+      <a href="#"><span class="icon">📊</span><strong>DMC</strong></a>
+      <a href="#"><span class="icon">💻</span><strong>ระบบ IT</strong></a>
+      <a href="contact.html"><span class="icon">📞</span><strong>ติดต่อ</strong></a>
+    </div>
+
+    <section class="section">
+      <div class="section-head">
+        <h3>ข่าวประชาสัมพันธ์</h3>
+        <a class="btn" href="news.html">ดูทั้งหมด</a>
+      </div>
+      <div class="news-grid">
+        <article class="news-item"><div class="thumb">📌</div><div class="news-body"><span class="tag">ประกาศ</span><h4>เปิดรับสมัครนักเรียนใหม่ ปีการศึกษา 2569</h4><p>ติดตามรายละเอียดและกำหนดการรับสมัครได้ที่เว็บไซต์โรงเรียน</p></div></article>
+        <article class="news-item"><div class="thumb">🎉</div><div class="news-body"><span class="tag">กิจกรรม</span><h4>กิจกรรมส่งเสริมทักษะผู้เรียน</h4><p>โรงเรียนจัดกิจกรรมพัฒนาผู้เรียนด้านเทคโนโลยีและคุณธรรม</p></div></article>
+        <article class="news-item"><div class="thumb">📝</div><div class="news-body"><span class="tag">วิชาการ</span><h4>ประกาศตารางสอบกลางภาค</h4><p>นักเรียนสามารถตรวจสอบตารางสอบและแนวปฏิบัติได้ที่นี่</p></div></article>
+      </div>
+    </section>
+  </section>
+
+  <aside class="right">
+    <div class="card">
+      <div class="card-title">ผู้บริหารสถานศึกษา</div>
+      <div class="director">
+        <div class="director-img">👩‍💼</div>
+        <h3>ผู้อำนวยการโรงเรียน</h3>
+        <p>โรงเรียนท่าลี่วิทยา</p>
+      </div>
+    </div>
+    <div class="card section">
+      <div class="card-title">ลิงก์ด่วน</div>
+      <div class="mini-list">
+        <a href="#">ระบบดูแลช่วยเหลือนักเรียน</a>
+        <a href="#">ปฏิทินการศึกษา</a>
+        <a href="downloads.html">ดาวน์โหลดเอกสาร</a>
+        <a href="#">Facebook โรงเรียน</a>
+      </div>
+    </div>
+  </aside>
+</main>
+<footer id="contact">
+  <div class="footer-inner">
+    <div>
+      <h3>โรงเรียนท่าลี่วิทยา</h3>
+      <p>อำเภอท่าลี่ จังหวัดเลย</p>
+    </div>
+    <div>
+      <p>โทรศัพท์: 000-000-0000</p>
+      <p>อีเมล: admin@thaliwit.ac.th</p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
